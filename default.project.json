@@ -1,17 +1,10 @@
 {
-  "name": "ProyekRoblox",
+  "name": "KerambaSenja",
+  "emitLegacyScripts": true,
   "tree": {
     "$className": "DataModel",
-    "ReplicatedStorage": {
-      "$path": "src/ReplicatedStorage"
-    },
-    "ServerScriptService": {
-      "$path": "src/ServerScriptService"
-    },
-    "StarterPlayer": {
-      "StarterPlayerScripts": {
-        "$path": "src/StarterPlayerScripts"
-      }
-    }
+    "ReplicatedStorage": { "$className": "ReplicatedStorage", "Shared": { "$path": "src/ReplicatedStorage" } },
+    "ServerScriptService": { "$className": "ServerScriptService", "KerambaSenja": { "$path": "src/ServerScriptService" } },
+    "StarterPlayer": { "$className": "StarterPlayer", "StarterPlayerScripts": { "$path": "src/StarterPlayer/StarterPlayerScripts" } }
   }
 }
